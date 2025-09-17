@@ -1,0 +1,79 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Professional Documentation Platform",
+    "section": "",
+    "text": "This is a modern documentation platform showcasing advanced features for technical writing. The platform demonstrates various capabilities including mathematical notation, multimedia content, and interactive elements.\n\n“Documentation is the foundation of knowledge sharing and collaborative development in modern software engineering.” — Best Practices Guide\n\n\n\nRecent advances in AI and machine learning have revolutionized code understanding (Nam et al. 2024). Additionally, LLM-based evaluation systems are becoming increasingly sophisticated (Gu et al. 2024).\n\n\nOur platform leverages cutting-edge technologies:\n\n\n\n\n\nComponent\nValue\nUnit\nStatus\n\n\n\n\nLoad Time\n0.8\nseconds\nOptimal\n\n\nUptime\n99.9\n%\nExcellent\n\n\nUsers\n500\nconcurrent\nActive\n\n\n\n\n\n\nThe platform supports inline mathematics like \\(E = mc^2\\) for simple expressions.\nComplex formulas are displayed in block format:\n\\[\n\\int_{-\\infty}^{\\infty} e^{-x^2} dx = \\sqrt{\\pi}\n\\]\nThis Gaussian integral is fundamental in probability theory1.\n\n\n\n\n\n\n\n\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\nKey Features: - Real-time rendering - Cross-platform support - Version control integration - Collaborative editing\n\n\n\n\nDuis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.\nApplications: - API documentation - Technical manuals - Research papers - Educational content\n\n\n\n\n\n\n\n\n\n\n\ngraph LR\n    A[Frontend] --&gt; B[API Gateway]\n    B --&gt; C[Content Engine]\n    B --&gt; D[Media Service]\n    C --&gt; E[Database]\n    D --&gt; F[File Storage]\n    \n    style A fill:#e1f5fe\n    style C fill:#f3e5f5\n    style E fill:#e8f5e8\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSystem Architecture\n\n\n\n\n\n\n\n\nDevelopment Workflow"
+  },
+  {
+    "objectID": "index.html#platform-features",
+    "href": "index.html#platform-features",
+    "title": "Professional Documentation Platform",
+    "section": "",
+    "text": "Recent advances in AI and machine learning have revolutionized code understanding (Nam et al. 2024). Additionally, LLM-based evaluation systems are becoming increasingly sophisticated (Gu et al. 2024).\n\n\nOur platform leverages cutting-edge technologies:\n\n\n\n\n\nComponent\nValue\nUnit\nStatus\n\n\n\n\nLoad Time\n0.8\nseconds\nOptimal\n\n\nUptime\n99.9\n%\nExcellent\n\n\nUsers\n500\nconcurrent\nActive\n\n\n\n\n\n\nThe platform supports inline mathematics like \\(E = mc^2\\) for simple expressions.\nComplex formulas are displayed in block format:\n\\[\n\\int_{-\\infty}^{\\infty} e^{-x^2} dx = \\sqrt{\\pi}\n\\]\nThis Gaussian integral is fundamental in probability theory1."
+  },
+  {
+    "objectID": "index.html#content-layout",
+    "href": "index.html#content-layout",
+    "title": "Professional Documentation Platform",
+    "section": "",
+    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\nKey Features: - Real-time rendering - Cross-platform support - Version control integration - Collaborative editing\n\n\n\n\nDuis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.\nApplications: - API documentation - Technical manuals - Research papers - Educational content"
+  },
+  {
+    "objectID": "index.html#system-architecture",
+    "href": "index.html#system-architecture",
+    "title": "Professional Documentation Platform",
+    "section": "",
+    "text": "graph LR\n    A[Frontend] --&gt; B[API Gateway]\n    B --&gt; C[Content Engine]\n    B --&gt; D[Media Service]\n    C --&gt; E[Database]\n    D --&gt; F[File Storage]\n    \n    style A fill:#e1f5fe\n    style C fill:#f3e5f5\n    style E fill:#e8f5e8"
+  },
+  {
+    "objectID": "index.html#media-gallery",
+    "href": "index.html#media-gallery",
+    "title": "Professional Documentation Platform",
+    "section": "",
+    "text": "System Architecture\n\n\n\n\n\n\n\n\nDevelopment Workflow"
+  },
+  {
+    "objectID": "index.html#footnotes",
+    "href": "index.html#footnotes",
+    "title": "Professional Documentation Platform",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nThe Gaussian integral appears frequently in statistics, quantum mechanics, and signal processing applications.↩︎"
+  },
+  {
+    "objectID": "slides/slides.html#ai-powered-development",
+    "href": "slides/slides.html#ai-powered-development",
+    "title": "Technical Documentation Platform",
+    "section": "AI-Powered Development",
+    "text": "AI-Powered Development\nLarge Language Models (LLMs) are transforming code understanding (Nam et al. 2024).\n\nAI Workflow"
+  },
+  {
+    "objectID": "slides/slides.html#platform-analytics",
+    "href": "slides/slides.html#platform-analytics",
+    "title": "Technical Documentation Platform",
+    "section": "Platform Analytics",
+    "text": "Platform Analytics\nLLM evaluation systems continue to evolve (Gu et al. 2024).\nLet’s examine our key metrics:"
+  },
+  {
+    "objectID": "slides/slides.html#conclusion",
+    "href": "slides/slides.html#conclusion",
+    "title": "Technical Documentation Platform",
+    "section": "Conclusion",
+    "text": "Conclusion\nOur platform demonstrates:\n\nGrowth: 166.7% user increase\nAI Integration: Advanced LLM capabilities\nScalability: Supporting thousands of users\n\nThank you!"
+  },
+  {
+    "objectID": "slides/slides.html#references",
+    "href": "slides/slides.html#references",
+    "title": "Technical Documentation Platform",
+    "section": "",
+    "text": "Gu, Jiawei, Xuhui Jiang, Zhichao Shi, Hexiang Tan, Xuehao Zhai, Chengjin Xu, Wei Li, et al. 2024. “A Survey on Llm-as-a-Judge.” arXiv Preprint arXiv:2411.15594.\n\n\nNam, Daye, Andrew Macvean, Vincent Hellendoorn, Bogdan Vasilescu, and Brad Myers. 2024. “Using an Llm to Help with Code Understanding.” In Proceedings of the IEEE/ACM 46th International Conference on Software Engineering, 1–13."
+  }
+]
